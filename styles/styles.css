@@ -97,6 +97,7 @@ h1, h2, h3, h4, p, a, div {
   display: flex;
   flex-direction: column;
   justify-content: space-around;
+  align-items: flex-start;
   height: 30%;
 }
 
@@ -143,8 +144,7 @@ h1, h2, h3, h4, p, a, div {
 .card__content {
   background-color: #1c1f4a;
   border-radius: 1rem;
-  padding: 1.8rem 2rem;
-  position: absolute;
+padding: 1.8rem 2rem 2.5rem 2rem;  position: absolute;
   width: 100%;
   height: calc(100% - 2.5rem);
   top: 2.5rem;
