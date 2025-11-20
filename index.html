@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time tracker</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+</head>
+
+<body>
+
+  <main class="dashboard">
+
+    <div class="card card--user">
+      <div class="card__report-info">
+        <div class="profile-pic-container">
+          <img src="./images/image-jeremy.png" alt="Jeremy Robson" style="width:100%; border-radius:50%;">
+        </div>
+
+        <div class="user-info">
+          <p class="report-for">Report for</p>
+          <h1 class="user-name">Jeremy Robson</h1>
+        </div>
+      </div>
+
+      <div class="timeframe-selector">
+        <button class="timeframe-link" id="daily">Daily</button>
+        <button class="timeframe-link active" id="weekly">Weekly</button>
+        <button class="timeframe-link" id="monthly">Monthly</button>
+      </div>
+    </div>
+
+    <div class="card card--activity work">
+      <div class="card__content">
+        <div class="card__header">
+          <h2 class="card__title">Work</h2>
+          <div class="card__options">...</div>
+        </div>
+        <div class="card__time">
+          <div class="current-time">...</div>
+          <div class="previous-time">...</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card--activity play">
+      <div class="card__content">
+        <div class="card__header">
+          <h2 class="card__title">Play</h2>
+          <div class="card__options">...</div>
+        </div>
+        <div class="card__time">
+          <div class="current-time">...</div>
+          <div class="previous-time">...</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card--activity study">
+      <div class="card__content">
+        <div class="card__header">
+          <h2 class="card__title">Study</h2>
+          <div class="card__options">...</div>
+        </div>
+        <div class="card__time">
+          <div class="current-time">...</div>
+          <div class="previous-time">...</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card--activity exercise">
+      <div class="card__content">
+        <div class="card__header">
+          <h2 class="card__title">Exercise</h2>
+          <div class="card__options">...</div>
+        </div>
+        <div class="card__time">
+          <div class="current-time">...</div>
+          <div class="previous-time">...</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card--activity social">
+      <div class="card__content">
+        <div class="card__header">
+          <h2 class="card__title">Social</h2>
+          <div class="card__options">...</div>
+        </div>
+        <div class="card__time">
+          <div class="current-time">...</div>
+          <div class="previous-time">...</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card--activity self-care">
+      <div class="card__content">
+        <div class="card__header">
+          <h2 class="card__title">Self Care</h2>
+          <div class="card__options">...</div>
+        </div>
+        <div class="card__time">
+          <div class="current-time">...</div>
+          <div class="previous-time">...</div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+
+</html>
